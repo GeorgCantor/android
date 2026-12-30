@@ -119,5 +119,3 @@ open class IDEAndroidCommonLayoutXmlFileManager(val module: Module) : AndroidLay
               else -> @Suppress("DEPRECATION") androidInfoProvider.getMainAndFlavorSourceProviders()
           }
         return AndroidModule(applicationPackage, sourceProviders.map { it.toVariant() })
-    }
-}
